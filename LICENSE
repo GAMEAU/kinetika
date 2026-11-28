@@ -1,0 +1,47 @@
+Kinetika — License Agreement / Лицензионное соглашение
+
+Copyright (c) 2026 GAMEAU — https://t.me/repos_github
+All rights reserved. / Все права защищены.
+
+ENGLISH
+
+Kinetika is freeware: you may download, install and use it free of charge,
+for personal and commercial use, and share the unmodified official installer
+with a link to https://t.me/repos_github.
+
+You may NOT:
+  - modify, decompile, disassemble, deobfuscate or reverse-engineer Kinetika,
+    or try to obtain its source code;
+  - remove or change the author's name, links or this notice;
+  - distribute modified versions, or sell Kinetika or include it in paid bundles;
+  - pass Kinetika off as your own work.
+
+The software is provided "as is", without warranty of any kind. In no event
+shall the author be liable for any claim, damages or other liability arising
+from the use of the software.
+
+Third-party components included in Kinetika remain under their own licenses
+(see THIRD_PARTY_NOTICES.md).
+
+РУССКИЙ
+
+Kinetika — бесплатная программа: её можно скачивать, устанавливать и
+использовать бесплатно, в личных и коммерческих целях, а также делиться
+неизменённым официальным установщиком со ссылкой на https://t.me/repos_github.
+
+Запрещается:
+  - изменять, декомпилировать, дизассемблировать, деобфусцировать Kinetika
+    или иным способом восстанавливать её исходный код;
+  - удалять или изменять имя автора, ссылки и это уведомление;
+  - распространять изменённые версии, продавать Kinetika или включать её
+    в платные сборки;
+  - выдавать Kinetika за свою работу.
+
+Программа предоставляется «как есть», без каких-либо гарантий. Автор не несёт
+ответственности за любой ущерб, связанный с её использованием.
+
+Сторонние компоненты в составе Kinetika распространяются по их собственным
+лицензиям (см. THIRD_PARTY_NOTICES.md).
+
+Kinetika is an independent project and is not affiliated with, endorsed by or
+sponsored by Spotify AB. "Spotify" is a trademark of Spotify AB.
