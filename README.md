@@ -33,7 +33,8 @@ panel.
 - **Always readable** — ink colour is picked for contrast against the real background, in the cover's hues.
 - **Feels the voice** — words follow the singer's pace, and a held scream turns the word red-hot: it trembles and boils, then cools down.
 - **Hears the words** — optional local speech recognition (Whisper) finds when each word is really sung; the song is learned as it plays and is exact on every next listen.
-- **Control notch** — seek, play/pause, next/previous, shuffle, repeat, Spotify volume, lyrics on/off.
+- **Control notch** — seek, play/pause, next/previous, shuffle, repeat, Spotify volume, ♥ save to Liked Songs, lyrics on/off.
+- **A spinning record** — on every song change a big record with the song's cover flies in above the title and spins.
 - **Every language** — lyrics in 41 writing systems: Chinese, Japanese, Korean, Arabic and Hebrew (right to left), Hindi and other Indian scripts, Thai, Greek, Vietnamese and more, each in a proper Windows font.
 - **Music right in the panel** — live search with covers, your playlists by link, Liked Songs and recent tracks. Click a song — it plays, without bringing the Spotify window up.
 - **8 fonts with Cyrillic**, text size and lyrics timing in the tray menu.
@@ -123,7 +124,8 @@ Kinetika показывает текст песни, которая играет
 - **Всегда читаемо** — цвет букв подбирается по контрасту с настоящим фоном, в оттенках обложки.
 - **Чувствует голос** — слова идут в темпе певца, а затянутый крик раскаляет слово: оно краснеет, дрожит и «кипит», потом остывает.
 - **Слышит слова** — локальное распознавание речи (Whisper, по желанию) находит, когда каждое слово действительно спето; песня выучивается во время прослушивания и при следующем — точна с первой секунды.
-- **Пульт-чёлка** — перемотка, пауза, вперёд/назад, перемешать, повтор, громкость Spotify, показать/скрыть текст.
+- **Пульт-чёлка** — перемотка, пауза, вперёд/назад, перемешать, повтор, громкость Spotify, ♥ в любимые треки, показать/скрыть текст.
+- **Крутящаяся пластинка** — при смене песни над названием вылетает большая пластинка с обложкой и вращается.
 - **Все языки** — текст в 41 письменности: китайский, японский, корейский, арабский и иврит (справа налево), хинди и другие индийские, тайский, греческий, вьетнамский и другие, у каждой свой шрифт Windows.
 - **Музыка прямо в панели** — поиск с обложками, ваши плейлисты по ссылке, «Любимые треки» и недавние. Нажали — заиграло, окно Spotify при этом не всплывает.
 - **8 шрифтов с кириллицей**, размер текста и синхронизация — в меню трея.
